@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ box-sizing: border-box;
+    color: rgb(237, 240, 243);
+}
+
+.protfolio{
+
+    background-color: rgb(87, 67, 107);
+    width: 1200;
+    height: fit-content;
+    
+}
+.my-portfolio{
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 30px;
+    
+}
+h3{
+    margin-top: 30px;
+    font-size: 1.4rem;
+    color: #38bdf8;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.container{
+    border: 1px solid #d1c9c9;
+    box-shadow: o 4px 20px rgba(0, 0, 0,0.2);
+    border-radius: 12px;
+    padding: 10px;
+}
+p{
+    color: #cbd5e1;
+    font-size: 1.05rem;
+}
+.Skills{
+    border: 1px solid #d1c9c9;
+    margin-top: 30px;
+    border-radius: 12px;
+    padding: 10px;
+}
+.education{
+    border: 1px solid #d1c9c9;
+    margin-top: 30px;
+    border-radius: 12px;
+    padding: 10px;
+}
